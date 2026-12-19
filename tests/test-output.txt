@@ -1,0 +1,16 @@
+PASS build
+PASS bad.js exit code
+PASS bad.js deprecated count
+PASS bad.js advisory count
+PASS bad.js endpoint line
+PASS clean.ts exit code
+PASS clean.ts findings
+PASS edge.rs exit code
+PASS edge.rs deprecated count
+PASS fixtures dir exit code
+PASS fixtures dir totals
+PASS json exit code
+PASS json deprecated field
+PASS missing path exit code
+PASS no args exit code
+ALL TESTS PASS
